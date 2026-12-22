@@ -1,5 +1,7 @@
 # Windows-10-Scripts
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Scripts for Windows 10 administration and management.
 
 ## Contents
